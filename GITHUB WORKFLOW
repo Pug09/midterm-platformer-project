@@ -1,0 +1,7 @@
+NEVER edit or commit any changes directly to the main branch.
+
+When creating a task or interacting with the MakeCode Arcade workspace:
+    You must make a branch connected from the LATEST version of the main branch (Not following this rule will lead to conflicts!!!)
+    You must already know what feature and or blocks to implement
+
+Use ONE sub-branch per task. By task it could be functions or a feature. It can never just a tiny change, and it can never be working on something OUTSIDE your feature.
