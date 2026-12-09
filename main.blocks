@@ -1,1 +1,18 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="Wb{Uakflr_~Bd/X|,u4%" x="0" y="0"></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="+:zTSRp[F}7L?g8?tk55">mySprite</variable><variable type="KIND_SpriteKind" id="GuP%llCOz4=,vogj8XF[">Player</variable><variable type="KIND_SpriteKind" id="tNm?4}UWVOA20tT|p%FD">Projectile</variable><variable type="KIND_SpriteKind" id="F{#PtsI,BD5$T9}7we5q">Food</variable><variable type="KIND_SpriteKind" id="?l-42His6C-)q1V~}}J;">Enemy</variable></variables><block type="pxt-on-start" id="Wb{Uakflr_~Bd/X|,u4%" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="Nuv[SD]HNzyNDcZ}EF:+"><field name="VAR" id="+:zTSRp[F}7L?g8?tk55">mySprite</field><value name="VALUE"><shadow type="math_number" id="{4;4#A/9W|_OzROp+ji~"><field name="NUM">0</field></shadow><block type="spritescreate" id="]itfV82?ZWK~w_)^%{}p"><value name="img"><shadow type="screen_image_picker" id="dUk26O[y]EF0OR:6):=l"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="[GlZ$AQtS-b(}jY%g!9v"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id="#F;fIVY$D!;%TvXSSCxA"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="0.V6-KR{w9?xuwE_FS[/"><field name="VAR" id="+:zTSRp[F}7L?g8?tk55">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="9!;_4,Z[s13TOk{y4f}:"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="tU36kivg:f(|)rWM;QQY"><field name="speed">100</field></shadow></value></block></next></block></statement></block></xml>
