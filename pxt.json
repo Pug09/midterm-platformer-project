@@ -2,7 +2,8 @@
     "name": "MIDTERM PLATFORMER PROJECT",
     "description": "",
     "dependencies": {
-        "device": "*"
+        "device": "*",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.1.0"
     },
     "files": [
         "main.blocks",
