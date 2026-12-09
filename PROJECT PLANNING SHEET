@@ -1,0 +1,50 @@
+﻿Project planning worksheet
+This worksheet will help you organize your thoughts and design your project before you get coding. Having this plan is the first step to creating a great project!
+Story
+What is the background story for your project?
+Jib is a part of an dungeon exploration team who was going to a jungle island to find this rare gem, unfortunately the team's plane is struck down before they can land. Jib is the only survivor with all equipement broken he's force to explore the dungeon for the rare gem before the extraction team gets you. if you don't have the gem by then you're going to be hanged by you're team manager.
+
+Our hero
+Who is the hero for your game?
+Jib
+
+How does the player control the hero?
+
+WASD + buttons (z,x)
+________________
+
+
+Goals/obstacles
+What are the goals that the player needs to accomplish?
+
+Find the rare gem.
+
+What obstacles prevent the player from achieving those goals?
+
+quick sand pits, sink holes and pits.
+
+What can the player do to overcome the obstacles?
+picking up items on the way down that affect gameplay.
+
+Enemies
+What kind of enemies does the player need to defeat?
+SNAKES, Mummies, the undead.
+
+How does each enemy move?
+LEFT -> RIGHT (BACK AND FORTH)
+
+What can the player do to beat the enemy?
+street fighte ass combat.
+
+Points
+How are points scored by the player?
+FOR EACH GEM OR OBSTACLE AVOIDED (POINTS UP) (THEY CAN GO DOWN IF PLAYER FAILS TO AVOID OBSTACLES) 
+
+What other special items can the player collect?        
+Primo gems, POLYCHROME
+
+Special Items
+What special things would you like to add to the project?
+SWINGING (LIKE SPIDERMAN), GACHA SYSTEM
+
+Project planning worksheet – Paige
